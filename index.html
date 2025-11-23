@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <title>Student Grade Calculator</title>
+    <style>
+        body{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container{
+            padding: 20px 30px;
+            border: 2px solid #294B29;
+            border-radius: 14px;
+            width: 439px;
+            margin: 0 auto;
+            background-color: #F5EFE6;
+        }
+        h1{
+            text-align: center;
+            margin-bottom: 18px;
+            color: #1A4D2E;
+        }
+        h3{
+            color: #1A4D2E;
+        }
+        label{
+            color: #4F6F52;
+        }
+        input{
+            padding: 8x;
+            border: 1px solid #294B29;
+            border-radius: 8px;
+            margin: 5px 10px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-weight: bold;
+        }
+        button{
+            padding: 10px;
+            border: 2px solid #DBCC95;
+            border-radius: 10px;
+            width: 100%;
+            background-color: #C6A969;
+            color: #FFFFEC;
+            font-size: 18px;
+            font-weight: bold;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        .name-group{
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 13px;
+        }
+        .name-group input{
+            background-color: #A8BBA3;
+            font-size: 18px;
+            text-align: center;
+            height: 29px;
+            color: #163020;
+        }
+        .grade-group{
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 13px;
+        }
+        .grade-group input{
+            background-color: #739072;
+            font-size: 18px;
+            text-align: center;
+            height: 30px;
+            color: #F5EFE6;
+        }
+        .finale{
+            background-color: #DBCC95;
+            padding: 10px;
+            border: 1px solid #C6A969;
+            border-radius: 6px;
+            font-size: 17px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Main heading for the Student Grade Calculator -->
+        <h1>Student Grade Calculator</h1>
+
+        <!-- Text boxes to input the student's name -->
+        <div class="name-group">
+            <label for="first">First Name</label>
+            <input type="text" id="first">
+        </div>
+        <div class="name-group">
+            <label for="last">Last Name</label>
+            <input type="text" id="last">
+        </div>
+
+        <!-- Indication for entering the student's grade -->
+        <h3>Enter Your Grades</h3>
+
+        <!-- Input fields for each subject grade-->
+        <div class="grade-group">
+            <label for="science">Science:</label>
+            <input type="number" id="science">
+        </div>
+        <div class="grade-group">
+            <label for="math">Math:</label>
+            <input type="number" id="math">
+        </div>
+        <div class="grade-group">
+            <label for="english">English:</label>
+            <input type="number" id="english">
+        </div>
+        <div class="grade-group">
+            <label for="filipino">Filipino:</label>
+            <input type="number" id="filipino">
+        </div>
+        <div class="grade-group">
+            <label for="ict">ICT:</label>
+            <input type="number" id="ict">
+        </div>
+        <div class="grade-group">
+            <label for="pe">PE:</label>
+            <input type="number" id="pe">
+        </div>
+
+        <br>
+        <!-- Button to calculate the student's GWA which activates the Pyscript-->
+        <button py-click="GWA">Calculate my GWA</button>
+
+        <br>
+       
+        <!-- To display the finale output -->
+        <h3>Finale Ouput</h3>
+        <div id="container" class="finale">
+            <p id="grades"></p> <!-- Display the student's name and grades-->
+            <p id="results"></p> <!-- Display the calculated GWA -->
+        </div>
+    </div>
+
+    <!-- Connects the Pyscript file to enable the calculator function-->
+    <script type="py" src="main.py"></script>
+</body>
+</html>
